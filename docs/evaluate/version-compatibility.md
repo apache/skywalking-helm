@@ -11,7 +11,7 @@ This is the combination every cell in `test/e2e/` installs on each CI run, so it
 | SkyWalking OAP | `11.0.0` | `oap.image.tag` — **required**, no default |
 | Horizon UI | `horizon-1.0.0` | `ui.image.tag` — **required**, no default |
 | BanyanDB | `0.11.0` (CI pins a GHCR build of that commit — see the note below) | `banyandb.image.tag` — **required** when `banyandb.enabled=true` |
-| `skywalking-banyandb-helm` subchart | `0.7.0` | `chart/skywalking/Chart.yaml` dependency |
+| `skywalking-banyandb-helm` subchart | `0.8.0-rc1` | `chart/skywalking/Chart.yaml` dependency |
 | Elasticsearch (ECK-managed) | `8.18.8` | `elasticsearch.version` |
 | `eck-operator` / `eck-elasticsearch` charts | `3.3.1` / `0.18.1` | `chart/skywalking/Chart.yaml` dependencies |
 | PostgreSQL (Bitnami chart `12.1.2`, demo only) | appVersion `15.1.0` | `chart/skywalking/Chart.yaml` dependency |

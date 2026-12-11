@@ -128,7 +128,7 @@ versions — the BanyanDB server version is `banyandb.image.tag`, currently `0.1
 | `eck-operator` | 3.3.1 | `https://helm.elastic.co/` | `elasticsearch.enabled` |
 | `eck-elasticsearch` (alias `elasticsearch`) | 0.18.1 | `https://helm.elastic.co/` | `elasticsearch.enabled` |
 | `postgresql` | 12.1.2 | `https://raw.githubusercontent.com/bitnami/charts/archive-full-index/bitnami` | `postgresql.enabled` |
-| `skywalking-banyandb-helm` (alias `banyandb`) | 0.7.0 | `oci://docker.io/apache` | `banyandb.enabled` |
+| `skywalking-banyandb-helm` (alias `banyandb`) | 0.8.0-rc1 | `oci://docker.io/apache` | `banyandb.enabled` |
 
 `make package` does the same `helm dep up` plus `helm package`, with `LICENSE` and `NOTICE` copied
 into the chart directory first, and drops `skywalking-helm-5.0.0.tgz` in the repo root. `make clean`

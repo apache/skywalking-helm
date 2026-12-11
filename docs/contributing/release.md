@@ -95,7 +95,7 @@ Every dependency version has to resolve before you can build. BanyanDB Helm is r
 to the same Docker Hub OCI namespace, so ask the registry:
 
 ```shell
-helm show chart oci://docker.io/apache/skywalking-banyandb-helm --version 0.7.0
+helm show chart oci://docker.io/apache/skywalking-banyandb-helm --version 0.8.0-rc1
 ```
 
 An `Error: ... not found` means it is not published there. Cross-check the source release exists too:
